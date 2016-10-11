@@ -1,3 +1,3 @@
-Welcome to the echelle_analysis_tool wiki!
+Welcome to the Echelle Analysis Tool (EAT) wiki. The idea behind EAT is use a modern programming language to easily and dynamically analyze echelle spectra. To get started all you need is a spectrum and a line list (included in examples), but you can realize EAT's full potential by installing MOOG and a MARCS model interpolator. 
 
 This page is under rapid development (hopefully), and should be a complete guide to using the Echelle Analysis Tool.
