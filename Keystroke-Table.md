@@ -1,4 +1,4 @@
-# Keystrokes Table
+# Keystroke Table
 Keystroke,           Function    
 ____
 **a**,               Automatically fits Gaussian model to lines in given order    
